@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Projeto Javascript</title>
+  </head>
+  <body>
+    <form id="form-red">
+        <div>Time 1 (Vermelho)</div>
+        
+        <label for="h-red">Tamanho Trave:</label>
+        <input type="number" id="h-red" value="100" />
+        <button type="button" id="btn-h-red">Aplicar Altura</button>
+        <br>
+        
+        <label for="count-red">Qtd. Bolas:</label>
+        <input type="number" id="count-red" value="10" />
+        <br>
+        <label for="vel-red">Velocidade (1-20):</label>
+        <input type="number" id="vel-red" value="7" />
+    </form>
+
+    <hr> <form id="form-blue">
+        <div>Time 2 (Azul)</div>
+        
+        <label for="h-blue">Tamanho Trave:</label>
+        <input type="number" id="h-blue" value="100" />
+        <button type="button" id="btn-h-blue">Aplicar Altura</button>
+        <br>
+        
+        <label for="count-blue">Qtd. Bolas:</label>
+        <input type="number" id="count-blue" value="10" />
+        <br>
+        <label for="vel-blue">Velocidade (1-20):</label>
+        <input type="number" id="vel-blue" value="7" />
+    </form>
+
+    <hr> <button type="button" id="btn-start-game">START GAME</button>
+
+    <button type="button" id="btn-reset">Reset</button>
+
+    <h2 id="score-display">Red: 0 - Blue: 0</h2>
+    <h3 id="goal-message"></h3>
+
+    <canvas></canvas>
+
+    <script type="module" src="main.js"></script> 
+  </body>
+</html>
